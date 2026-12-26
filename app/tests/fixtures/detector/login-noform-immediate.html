@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<title>登录</title>
+<style>
+  body { font: 14px/1.6 "Microsoft YaHei", system-ui, sans-serif; background: #f5f7fa; margin: 0; }
+  .box { width: 360px; margin: 80px auto; background: #fff; padding: 28px; border-radius: 8px; box-shadow: 0 2px 12px rgba(0,0,0,.06); }
+  h1 { font-size: 18px; margin: 0 0 20px; }
+  input { width: 100%; box-sizing: border-box; height: 40px; margin-bottom: 14px; padding: 0 12px;
+          border: 1px solid #dcdfe6; border-radius: 4px; font-size: 14px; }
+  button { height: 40px; padding: 0 20px; border: 1px solid #dcdfe6; border-radius: 4px;
+           background: #fff; font-size: 14px; cursor: pointer; margin-right: 8px; }
+  button.primary { background: #1a6fd4; border-color: #1a6fd4; color: #fff; }
+  .ok { color: #2e7d32; margin-top: 12px; }
+</style>
+</head>
+<body>
+<div class="box">
+  <h1>用户登录</h1>
+  <input id="acct" type="text" placeholder="请输入用户名/手机号/邮箱" autocomplete="username">
+  <input id="pwd" type="password" placeholder="请输入密码" maxlength="100" autocomplete="current-password">
+  <button id="login" type="button" class="primary">立即登录</button>
+  <button type="button">账号找回</button>
+  <div id="result"></div>
+</div>
+<script>
+document.getElementById('login').addEventListener('click', function () {
+  setTimeout(function () {
+    document.getElementById('result').innerHTML = '<div class="ok">登录成功，正在进入</div>';
+  }, 150);
+});
+</script>
+</body>
+</html>
